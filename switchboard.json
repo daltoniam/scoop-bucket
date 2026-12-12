@@ -1,19 +1,19 @@
 {
-    "version": "2026.1129.0",
+    "version": "2026.1211.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/daltoniam/switchboard/releases/download/v2026.1129.0/switchboard_2026.1129.0_windows_amd64.zip",
+            "url": "https://github.com/daltoniam/switchboard/releases/download/v2026.1211.0/switchboard_2026.1211.0_windows_amd64.zip",
             "bin": [
                 "switchboard.exe"
             ],
-            "hash": "5cf63f9d9b50d2325b3418babd2dac3d0476439f344a13d2f53bd94a0972e2aa"
+            "hash": "3a2433c3178da8fc1994e0085d094b76da1358e12e07c8e35b6749f3a5ebef25"
         },
         "arm64": {
-            "url": "https://github.com/daltoniam/switchboard/releases/download/v2026.1129.0/switchboard_2026.1129.0_windows_arm64.zip",
+            "url": "https://github.com/daltoniam/switchboard/releases/download/v2026.1211.0/switchboard_2026.1211.0_windows_arm64.zip",
             "bin": [
                 "switchboard.exe"
             ],
-            "hash": "59e0719dfb4e3600f96385fc868a477f4fe71c7567edffa743af3ba65bc6b8fe"
+            "hash": "5d52c5187da842759f079e7343c4ba381f9dd7ae62f36f3992667d00702f6889"
         }
     },
     "homepage": "https://github.com/daltoniam/switchboard",
